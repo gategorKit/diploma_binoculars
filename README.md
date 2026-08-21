@@ -35,6 +35,7 @@ diploma_binoculars/
 ├── takeData.py          # COM-порты, парсинг HEX-пакетов Arduino и NMEA GPS
 ├── map.py               # Загрузка и кэширование карт через Geoapify API
 ├── checkUpdateMap.py    # Формула гаверсинуса: решение об обновлении карты
+├── config.json          # Конфигурация: IP камеры, порты
 └── Diplom_Fadeev.pdf    # Полный текст дипломной работы
 ```
 
