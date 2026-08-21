@@ -1,5 +1,12 @@
 # 🔭 Электронный бинокль с HUD-интерфейсом
 
+![Python](https://img.shields.io/badge/Python-3-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-Qt_6-41CD52?style=for-the-badge&logo=qt&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-Video-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+![Arduino](https://img.shields.io/badge/Arduino-Serial-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+
+---
+
 Дипломный проект: десктопное приложение для электронного бинокля — видеопоток с IP-камеры + данные аппаратных датчиков (гироскоп, компас, дальномер, GPS, термометр) в едином HUD-интерфейсе в реальном времени.
 
 Проект выполнен на базе ООО «НПФ «ПРОТЕРА».
